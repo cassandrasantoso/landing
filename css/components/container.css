@@ -4,8 +4,7 @@
   background: #f9f7f4;
 }
 
-.how-it-works::before {
-  content: "How it works";
+.how-it-works h2 {
   display: block;
   font-size: 1.6rem;
   font-weight: 800;
